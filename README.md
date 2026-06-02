@@ -361,3 +361,7 @@ MIT -- 详见 [LICENSE](https://github.com/pewdiepie-archdaemon/odysseus/blob/ma
                ~^~  all aboard!  ~^~
        ~^~^~~^~^~~^~^~~^~^~~^~^~~^~^~~^~^~~^~^~
 ```
+
+---
+
+> 本 README 汉化自 [https://github.com/pewdiepie-archdaemon/odysseus](https://github.com/pewdiepie-archdaemon/odysseus)
